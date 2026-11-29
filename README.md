@@ -1,9 +1,7 @@
-# SautiLink Developers
+# SautiLink Corporation
 
-Public developer resources and documentation for SautiLink. Published through GitHub Pages at https://sautilink.github.io/.
+https://sautilink.github.io/ redirects to the official GitHub organization: https://github.com/sautilink-corporation.
 
-This repository contains the public website only. API credentials, internal architecture, private source code and proprietary brand assets must not be published here.
+The original Developer Portal is preserved on the `developer-portal` branch for future deployment.
 
-Deployment: Settings → Pages → Deploy from a branch → main → /(root).
-
-Copyright © SautiLink Corporation. All rights reserved. Public visibility does not grant a license to reuse the website or brand assets.
+Copyright © 2026 SautiLink Corporation. All rights reserved.
